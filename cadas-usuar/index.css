@@ -1,0 +1,85 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  .container {
+    background-color: #4a6a2b; /* verde escuro */
+    border-radius: 20px;
+    padding: 40px 30px;
+    max-width: 350px;
+    width: 90%;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+  .form-inner {
+    background-color: #5a7d36; /* verde médio */
+    border-radius: 15px;
+    padding: 30px 25px;
+  }
+  h2 {
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-align: center;
+  }
+  label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 5px;
+    margin-top: 20px;
+  }
+  input[type="text"],
+  input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: none;
+    background-color: #4a6a2b;
+    color: #ccc;
+    font-size: 14px;
+  }
+  input::placeholder {
+    color: #587a3d;
+  }
+  .social-login {
+    margin-top: 25px;
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+  }
+  .social-login span {
+    margin-right: 8px;
+  }
+  .social-icons {
+    display: flex;
+    gap: 12px;
+    margin-left: 6px;
+  }
+  .social-icons svg {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    filter: brightness(1) saturate(0) invert(1); /* deixa branco */
+    transition: filter 0.3s;
+  }
+  .social-icons svg:hover {
+    filter: brightness(1) saturate(1) invert(0);
+  }
+  
+  /* Responsividade */
+  @media (min-width: 600px) {
+    .container {
+      max-width: 400px;
+    }
+  }
+  

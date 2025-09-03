@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cadastro</title>
+<link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="form-inner">
+      <h2>Cadastrar</h2>
+      <form id="registerForm">
+        <label for="account">Conta</label>
+        <input type="text" id="account" name="account" placeholder="Digite sua conta" required />
+
+        <label for="password">Senha</label>
+        <input type="password" id="password" name="password" placeholder="Digite sua senha" required />
+        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirme sua senha" required />
+
+        <div class="social-login">
+          <span>Entrar com</span>
+          <div class="social-icons">
+            <!-- Google -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 512"><path fill="#4285F4" d="M488 261.8c0-17.4-1.6-34-4.7-50.2H249v95.3h135.4c-5.8 31-24 57.3-51.3 75v62.2h82.9c48.5-44.7 76.9-110.4 76.9-182.3z"/><path fill="#34A853" d="M249 492c67 0 123.2-22 164.2-59.7l-82.9-62.2c-23.1 15.6-52.8 24.7-81.3 24.7-62.5 0-115.5-42.1-134.5-99.1H30.7v62.4C72 447.7 154 492 249 492z"/><path fill="#FBBC05" d="M114.5 295.7c-4.9-14.5-7.7-30.1-7.7-46s2.8-31.5 7.7-46V141H30.7c-15.6 30.6-24.5 65.2-24.5 102.7s8.9 72.1 24.5 102.7l83.8-62.4z"/><path fill="#EA4335" d="M249 97.7c34.6 0 65.8 11.9 90.3 35.2l67.7-67.7C367.7 25 308.7 0 249 0 154 0 72 44.3 30.7 141l83.8 62.4c19-57 72-99.1 134.5-99.1z"/></svg>
+
+            <!-- Facebook -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path fill="#1877F2" d="M279.14 288l14.22-92.66h-88.91V127.39c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S257.91 0 225.36 0c-73.61 0-121.5 44.93-121.5 127.13v70.21H22.89V288h80.97v224h100.2V288z"/></svg>
+
+            <!-- Apple -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path fill="#000000" d="M318.7 268.7c-.2-54.7 44.4-80.9 46.4-82.3-25.3-37-64.7-42.1-78.6-42.6-33.5-3.4-65.3 19.8-82.3 19.8-17 0-43.5-19.3-71.7-18.7-36.9.6-71.1 21.5-90.3 54.7-38.6 67-9.9 166.3 27.7 220.7 18.4 27 40.3 57.3 69 56.2 27.6-1 38-17.9 71.4-17.9 32.8 0 42 17.9 71.7 17.3 29.5-.5 48-27.5 66.4-54.4 20.9-30.2 29.5-59.3 30-60.7-1-.4-57.9-22.2-58.1-87.7zm-48.1-168c14.9-18.1 25-43.4 22.2-68.7-21.5.9-47.4 14.4-62.6 32.5-13.7 16-25.6 41.6-22.4 66.1 23.8 1.9 48.1-12 62.8-30z"/></svg>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
